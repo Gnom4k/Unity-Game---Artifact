@@ -1630,7 +1630,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 0.79
-  m_Text: Artifact Health
+  m_Text: "\u0416\u0438\u0437\u043D\u044C \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430"
 --- !u!222 &227261607
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -22307,7 +22307,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 0.79
-  m_Text: 'Remaining time:'
+  m_Text: "\u041E\u0441\u0442\u0430\u043B\u043E\u0441\u044C \u0432\u0440\u0435\u043C\u0435\u043D\u0438:"
 --- !u!222 &1351098778
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -24459,7 +24459,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9ae34f67baa154478745ac5ee8547ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  footStepsParticles: {fileID: 854733552}
   movementSpeed: 3
 --- !u!61 &1529478010
 BoxCollider2D:
@@ -25370,9 +25369,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 0.79
-  m_Text: 'Backpack:
-
-    0/30'
+  m_Text: "\u042F\u0433\u043E\u0434:\n0/30"
 --- !u!222 &1606925033
 CanvasRenderer:
   m_ObjectHideFlags: 0
