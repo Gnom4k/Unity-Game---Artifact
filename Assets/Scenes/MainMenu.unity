@@ -1245,7 +1245,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 1122, y: 33}
+  m_AnchoredPosition: {x: 1164, y: 32}
   m_SizeDelta: {x: 610.3, y: 36.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1632552935
@@ -1280,7 +1280,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: made by gnom4k
+  m_Text: Y. K. ISP 24-23
 --- !u!222 &1632552936
 CanvasRenderer:
   m_ObjectHideFlags: 0
